@@ -1,0 +1,56 @@
+# =====================================================================
+# .gitignore da pasta banco/  (Sistema de Gestão e Vendas - Loja de Roupas)
+# =====================================================================
+# Este arquivo diz ao Git o que NÃO deve ser enviado ao repositório.
+# Regra de ouro: nada que seja segredo, pessoal ou gerado na sua máquina.
+# Os scripts .sql e a documentação SOBEM (não ignore *.sql!).
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 1. SEGREDOS (nunca subir: senhas, chaves, strings de conexão)
+# ---------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------------------------------------------------------------------
+# 2. BACKUPS E DUMPS (podem conter dados reais de clientes)
+# ---------------------------------------------------------------------
+*.backup
+*.dump
+*.bak
+*.sql.gz
+*.sql.zip
+*.dump.gz
+
+# ---------------------------------------------------------------------
+# 3. ARQUIVOS PESSOAIS (só do responsável pelo banco)
+# ---------------------------------------------------------------------
+pessoal/
+*PESSOAL*.md
+
+# Rascunhos de SQL: nomeie com ".local.sql" e ficam só na sua máquina
+*.local.sql
+rascunho*.sql
+
+# ---------------------------------------------------------------------
+# 4. FERRAMENTAS (DBeaver e editores)
+# ---------------------------------------------------------------------
+.dbeaver/
+.dbeaver-data-sources*.xml
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------
+# 5. SISTEMA OPERACIONAL E TEMPORÁRIOS
+# ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.tmp
